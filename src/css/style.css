@@ -1,0 +1,203 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f7f6;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+header {
+    background: linear-gradient(135deg, #2c3e50, #27ae60);
+    color: #ffffff;
+    text-align: center;
+    padding: 35px 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    font-size: 1.8rem;
+    margin-bottom: 8px;
+}
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Quadro de Aviso da Escala */
+.aviso-escala {
+    background-color: #e8f8f5;
+    border-left: 5px solid #27ae60;
+    padding: 15px 20px;
+    border-radius: 6px;
+    margin-bottom: 30px;
+    font-size: 0.95rem;
+    color: #1e8449;
+}
+
+/* Seção do Catálogo */
+#catalogo {
+    margin-bottom: 40px;
+}
+
+#catalogo h2, #orcamento h2 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+    border-bottom: 2px solid #27ae60;
+    padding-bottom: 8px;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    border: 1px solid #e1e8ed;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+}
+
+.card-icon {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    color: #27ae60;
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 12px;
+}
+
+.card ul {
+    list-style-type: disc;
+    padding-left: 20px;
+    font-size: 0.85rem;
+    color: #555;
+}
+
+/* Formulário */
+#orcamento {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.subtitulo-form {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+form label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+form input, form select, form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    background-color: #fafafa;
+}
+
+form input:focus, form select:focus, form textarea:focus {
+    outline: none;
+    border-color: #27ae60;
+    background-color: #fff;
+}
+
+form textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+button[type="submit"] {
+    width: 100%;
+    background-color: #25d366;
+    color: #ffffff;
+    border: none;
+    padding: 15px;
+    margin-top: 25px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button[type="submit"]:hover {
+    background-color: #1ebc57;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+    .cards-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* Seções Informativas (Extras e Pagamento) */
+.secao-info {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    margin-bottom: 30px;
+    border-left: 4px solid #27ae60;
+}
+
+.secao-info h2 {
+    font-size: 1.25rem;
+    color: #2c3e50;
+    margin-bottom: 12px;
+}
+
+.lista-extras {
+    list-style: none;
+    padding-left: 0;
+}
+
+.lista-extras li {
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+    color: #444;
+}
+
+.pagamento-detalhes p {
+    font-size: 0.95rem;
+    margin-bottom: 8px;
+    color: #444;
+}
